@@ -1,3 +1,8 @@
+TODO
+3. Now that you have a pipeline, extend it to include the creation of a docker image. Once a package has been created its docker 
+
+image should be pushed to a docker registry (prefer dockerhub).
+
 ## What?
 
 ## Requirements

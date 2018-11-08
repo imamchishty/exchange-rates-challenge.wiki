@@ -18,6 +18,7 @@ The exchange rate for the from/to currencies should be maintained for an hour, i
 
 ## Rules and expected result:
 * You cannot use Spring (unless if you haven't used it before)
+* If you insist on using Java take a look at these frameworks, [Javalin](https://javalin.io/) or [Micronaut](http://micronaut.io/) - I personally recommend Micronaut.
 * You can use whatever language you like even Java.
 * Github repo naming convention: `https://github.com/name/exchange-rates-task1`
 * You must provide your GitHub repo README which must include: design diagram and steps on how to run.

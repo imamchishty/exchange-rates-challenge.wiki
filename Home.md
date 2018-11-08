@@ -15,7 +15,7 @@ For the sake of simplicity we will limit the number of currencies to AED, EUR, G
 
 ## What you need
 - GitHub account (https://github.com)
-- Travis account (https://travis-ci.org)
+- CI Saas, e.g. Travis account (https://travis-ci.org) or Circle CI (https://circleci.com/) - both offer free tiers.
 - DockerHub (https://hub.docker.com/)
 
 ## Challenges

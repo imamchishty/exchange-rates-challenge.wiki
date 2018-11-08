@@ -20,7 +20,7 @@ For the sake of simplicity we will limit the number of currencies to AED, EUR, G
 
 ## Challenges
 * 1, [Build the REST API](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-1)
-* 2, [Travis Setup](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-2)
+* 2, [Pipeline Setup](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-2)
 * 3, [Docker Image](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-3)
 * 4, [Java Client](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-4)
 * 5, [OAuth2](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-5)

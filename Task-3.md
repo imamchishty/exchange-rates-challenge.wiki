@@ -3,6 +3,8 @@ TODO
 
 image should be pushed to a docker registry (prefer dockerhub).
 
+For those using Java - https://circleci.com/blog/dockerizing-java-apps-with-circleci-and-jib/ 
+
 ## What?
 
 ## Requirements

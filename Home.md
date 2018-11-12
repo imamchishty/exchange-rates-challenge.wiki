@@ -27,7 +27,7 @@ For the sake of simplicity we will limit the number of currencies to AED, EUR, G
 * 6, [Kubernetes](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-6)
 * 7, [Application Monitoring using Prometheus](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-7)
 * 8, [Pipeline & Canary Releases](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-8)
-* 9, [Terraform for GCP configuration](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-9)
+* 9, [Terraform for GCP configuration of Kubernetes](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-9)
 * 10, [Serverless](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-10)
 * 11, [RSocket](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-11)
 * 12, [NoSQL](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-12)

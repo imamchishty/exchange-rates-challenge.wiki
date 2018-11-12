@@ -27,14 +27,15 @@ For the sake of simplicity we will limit the number of currencies to AED, EUR, G
 * 6, [Kubernetes](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-6)
 * 7, [Application Monitoring using Prometheus](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-7)
 * 8, [Pipeline & Canary Releases](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-8)
-* 9, [Serverless](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-9)
-* 10, [RSocket](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-10)
-* 11, [NoSQL](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-11)
-* 12, [Blockchain](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-12)
+* 9, [Teraform for GCP configuration](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-9)
+* 10, [Serverless](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-10)
+* 11, [RSocket](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-11)
+* 12, [NoSQL](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-12)
+* 13, [Blockchain](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-13)
 
 ## Future Tasks TBD
-* 13, [Java Client](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-13)
-* 14, [OAuth2](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-14)
-* 15, [Mobile App](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-15)
+* 14, [Java Client](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-14)
+* 15, [OAuth2](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-15)
+* 16, [Mobile App](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-16)
 
 

@@ -22,13 +22,19 @@ For the sake of simplicity we will limit the number of currencies to AED, EUR, G
 * 1, [Build the REST API](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-1)
 * 2, [Pipeline Setup](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-2)
 * 3, [Docker Image](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-3)
-* 4, [Java Client](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-4)
-* 5, [OAuth2](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-5)
-* 6, [Cloud Deployment - Google](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-6)
-* 7, [Kubernetes](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-7)
-* 8, [Serverless](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-8)
-* 9, [RSocket](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-9)
-* 10, [NoSQL](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-10)
-* 11, [Blockchain](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-11)
-* 12, [Mobile App](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-12)
+* 4, [Cloud Deployment - Google](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-4)
+* 5, [Logging, Application Profiling] (https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-5)
+* 6, [Kubernetes](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-6)
+* 7, [Application Monitoring using Prometheus] (https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-7)
+* 8, [Pipeline, Canary Releases](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-8)
+* 9, [Serverless](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-9)
+* 10, [RSocket](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-10)
+* 11, [NoSQL](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-11)
+* 12, [Blockchain](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-12)
+
+## Future Tasks TBD
+* 13, [Java Client](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-13)
+* 14, [OAuth2](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-14)
+* 15, [Mobile App](https://github.com/imamchishty/exchange-rates-challenge/wiki/Task-15)
+
 
